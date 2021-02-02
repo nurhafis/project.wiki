@@ -1,1 +1,2 @@
-Welcome to the project wiki!
+Ini adalah wiki or ebook saya .terima kasih telah kepoin
+
